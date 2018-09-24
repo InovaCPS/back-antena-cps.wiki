@@ -2,4 +2,4 @@ A Central de Parceiros é uma plataforma do Centro Paula Souza, administrada por
 
 Para colaborar ou fazer sugestões: [comece aqui](https://github.com/InovaCPS/central-de-parceiros-CPS/issues).
 
-[Guia de estilo]http://flask.pocoo.org/docs/1.0/styleguide)
+[Guia de estilo](http://flask.pocoo.org/docs/1.0/styleguide)
